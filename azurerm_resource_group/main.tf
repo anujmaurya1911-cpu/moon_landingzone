@@ -26,3 +26,7 @@ variable "three" {
 variable "four" {
   
 }
+
+variable "ten" {
+  
+}
