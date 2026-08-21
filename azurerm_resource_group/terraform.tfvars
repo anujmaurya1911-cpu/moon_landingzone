@@ -6,3 +6,14 @@ rgs = {
 }
 
 }
+
+
+two = {
+rg5 = {
+    name = "nni"
+    location = "east us"
+}
+
+
+
+}

@@ -13,3 +13,7 @@ location = each.value.location
 variable "one" {
   
 }
+
+variable "two" {
+  
+}
