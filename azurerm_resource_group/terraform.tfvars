@@ -26,3 +26,10 @@ name = "nni"
 location = "east us"
 }
 }
+
+ten = {
+rg45 = {
+name = "shaktiman"
+location = "centralindia"
+}
+}
